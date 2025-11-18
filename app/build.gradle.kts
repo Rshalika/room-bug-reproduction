@@ -41,14 +41,14 @@ room {
 
 dependencies {
 
-    // Simulate a library that pulls in old serialization verison
+    // Simulate old library
 //    implementation(project(":anchor-serializer-16"))
 
 
-    // Simulate a library that pulls in old serialization verison
+    // Simulate old library
 //    implementation("io.intercom.android:intercom-sdk-base:17.3.0")
 
-    // Simulate a library that pulls in old serialization verison
+    // Simulate old library
     implementation("io.ktor:ktor-serialization-kotlinx-json:3.0.0")
 
     // Optional: anchor main runtime to 1.9.0 as a workaround
